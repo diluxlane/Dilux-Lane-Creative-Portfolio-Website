@@ -32,8 +32,8 @@ The site is built with Vite and vanilla JavaScript, with GSAP + ScrollTrigger fo
 1. **Zyberlane** — founder-led technology and innovation brand. [Live](https://zyberlane.com) · [Showcase](https://github.com/diluxlane/Zyberlane-Website-Showcase)
 2. **Divine Tattoo** — client website. [Live](https://divinetattoo.vercel.app) · [Showcase](https://github.com/diluxlane/Divine-Tattoo-Website-Showcase)
 3. **Dilux Lane Freefall** — cinematic web experience, inspired by Gireesh Kumar Reddy. [Live](https://dilux-lane-freefall-zyberlane.vercel.app) · [Showcase](https://github.com/diluxlane/Dilux-Lane-Freefall-Showcase)
-4. **Zyberlane XR** — experimental extended reality project. [Live](https://zyberlane-xr.vercel.app) · [Showcase](https://github.com/diluxlane/Zyberlane-XR-Showcase)
-5. **Zyberlane Particle Lab** — interactive creative technology experiment. [Live](https://zyberlane-particle-lab.vercel.app) · [Showcase](https://github.com/diluxlane/Zyberlane-Particle-Lab-Showcase)
+4. **Zyberlane Prism** — experimental extended reality project. [Live](https://zyberlane-prism.vercel.app) · [Showcase](https://github.com/diluxlane/Zyberlane-Prism-Showcase)
+5. **Zyberlane Matter** — interactive creative technology experiment. [Live](https://zyberlane-matter.vercel.app) · [Showcase](https://github.com/diluxlane/Zyberlane-Matter-Showcase)
 6. **Commons** — digital platform, in development. Source private.
 
 ## Tech Stack
