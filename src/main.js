@@ -152,7 +152,7 @@ PROJECTS.forEach((p, i) => {
   const el = document.createElement('article');
   el.className = 'card' + (i % 2 ? ' flip' : '');
   const links = [];
-  if (p.repo) links.push(`<a class="icon-btn" href="${p.repo}" target="_blank" rel="noopener" aria-label="${p.title} source showcase on GitHub">${gh}</a>`);
+  if (p.repo) links.push(`<a class="icon-btn" href="${p.repo}" target="_blank" rel="noopener" aria-label="${p.title} on GitHub">${gh}</a>`);
   links.push(p.live ? `<a class="pill" href="${p.live}" target="_blank" rel="noopener">${tri}Live site ${ext}</a>` : `<span class="pill muted">In development</span>`);
   const media = p.image
     ? `<div class="shot"><img src="${p.image}" alt="${p.alt}" loading="lazy" width="1600" height="827" /></div>`
